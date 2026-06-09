@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="1766880ef3dd4e4691d154914a6564f6" Name="Diagram1">
+        <EntityTypeShape EntityType="DEMO22KABModel.Categories" Width="1.5" PointX="0.75" PointY="3.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="DEMO22KABModel.Guests" Width="1.5" PointX="2.75" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DEMO22KABModel.Manufacturers" Width="1.5" PointX="0.75" PointY="6.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DEMO22KABModel.OrderDetails" Width="1.5" PointX="5.25" PointY="3.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="DEMO22KABModel.Orders" Width="1.5" PointX="3" PointY="10" IsExpanded="true" />
+        <EntityTypeShape EntityType="DEMO22KABModel.PickupPoints" Width="1.5" PointX="0.75" PointY="9.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DEMO22KABModel.Products" Width="1.5" PointX="3" PointY="2.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="DEMO22KABModel.Roles" Width="1.5" PointX="1.5" PointY="14.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DEMO22KABModel.Suppliers" Width="1.5" PointX="0.75" PointY="0.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="DEMO22KABModel.sysdiagrams" Width="1.5" PointX="4.75" PointY="7.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="DEMO22KABModel.Users" Width="1.5" PointX="0.75" PointY="11.375" IsExpanded="true" />
+        <AssociationConnector Association="DEMO22KABModel.FK__Products__Catego__5629CD9C" ManuallyRouted="false" />
+        <AssociationConnector Association="DEMO22KABModel.FK__Products__Manufa__571DF1D5" ManuallyRouted="false" />
+        <AssociationConnector Association="DEMO22KABModel.FK__OrderDeta__Order__52593CB8" ManuallyRouted="false" />
+        <AssociationConnector Association="DEMO22KABModel.FK__OrderDeta__Produ__534D60F1" ManuallyRouted="false" />
+        <AssociationConnector Association="DEMO22KABModel.FK__Orders__PickupPo__5441852A" ManuallyRouted="false" />
+        <AssociationConnector Association="DEMO22KABModel.FK__Orders__UserID__5535A963" ManuallyRouted="false" />
+        <AssociationConnector Association="DEMO22KABModel.FK__Products__Suppli__5812160E" ManuallyRouted="false" />
+        <AssociationConnector Association="DEMO22KABModel.FK__Users__RoleID__59063A47" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
